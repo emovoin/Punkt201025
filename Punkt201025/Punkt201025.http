@@ -1,0 +1,6 @@
+@Punkt201025_HostAddress = http://localhost:5262
+
+GET {{Punkt201025_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
